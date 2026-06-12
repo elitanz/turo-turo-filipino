@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Turo Turo Filipino Cuisine · Jacksonville, NC</title>
+<meta name="description" content="Turo Turo Filipino Cuisine — a family-run, point-point Filipino kitchen in Jacksonville, NC. Pork adobo, kare-kare, sisig, lechon kawali, lumpia, pancit and pho, made fresh daily. Featured on Our State's International Food Trail." />
+<meta name="theme-color" content="#34205c" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@300;400;500;600;700&family=Gochi+Hand&display=swap" rel="stylesheet" />
+
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="Turo Turo Filipino Cuisine · Jacksonville, NC" />
+<meta property="og:description" content="Point, point, plate. A family-run Filipino kitchen in Jacksonville, NC — adobo, kare-kare, sisig, lumpia and more, made fresh every day." />
+<meta property="og:image" content="https://images.pexels.com/photos/35482850/pexels-photo-35482850.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:locale" content="en_US" />
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Restaurant","name":"Turo Turo Filipino Cuisine",
+  "servesCuisine":["Filipino","Vietnamese"],"priceRange":"$$","telephone":"+1-910-333-9294",
+  "url":"https://elitanz.github.io/turo-turo-filipino/",
+  "address":{"@type":"PostalAddress","streetAddress":"331 Western Blvd, Ste C","addressLocality":"Jacksonville","addressRegion":"NC","postalCode":"28546","addressCountry":"US"},
+  "geo":{"@type":"GeoCoordinates","latitude":34.7332,"longitude":-77.4180},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"11:00","closes":"21:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"12:00","closes":"21:00"}
+  ],
+  "sameAs":["https://www.facebook.com/p/Filipino-Cuisine-100046661384630/"]
+}
+</script>
+
+<style>
+  :root{
+    --cream:#fdf6e9;--cream-2:#f8ebd0;--ink:#2c1d12;
+    --mango:#ef9f1a;--mango-bright:#f9bd3e;
+    --ube:#5a3691;--ube-deep:#34205c;--ube-2:#432a72;
+    --leaf:#2f8a52;--leaf-deep:#1f6a3d;--red:#d8443a;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  section{scroll-margin-top:74px}
+
+  /* ---- Banig woven-weave signature band ---- */
+  .banig{
+    height:16px;
+    background:
+      repeating-linear-gradient(45deg,var(--mango) 0 14px,var(--leaf) 14px 28px),
+      repeating-linear-gradient(-45deg,rgba(255,255,255,.18) 0 14px,transparent 14px 28px);
+    background-blend-mode:overlay;
+    border-top:3px solid var(--ube-deep);border-bottom:3px solid var(--ube-deep);
+  }
+
+  /* ---- Nav ---- */
+  header.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(18px,5vw,48px);transition:.4s}
+  header.nav.scrolled{background:rgba(52,32,92,.97);padding:11px clamp(18px,5vw,48px);box-shadow:0 6px 26px rgba(0,0,0,.3)}
+  .brand{display:flex;flex-direction:column;color:#fff}
+  .brand .mark{font-family:'Bricolage Grotesque';font-weight:800;font-size:23px;line-height:1;letter-spacing:-.5px;color:var(--mango-bright)}
+  .brand .mark span{color:#fff}
+  .brand .sub{font-size:10px;letter-spacing:3.5px;text-transform:uppercase;color:#e7d9ff;margin-top:4px}
+  .navlinks{display:flex;gap:28px;align-items:center}
+  .navlinks a{color:#fff;font-size:14px;font-weight:500;opacity:.92;transition:color .2s}
+  .navlinks a:hover{color:var(--mango-bright)}
+  .nav-call{border:1.5px solid var(--mango);color:var(--mango-bright)!important;padding:8px 17px;border-radius:40px;font-weight:700;opacity:1!important}
+  .nav-call:hover{background:var(--mango);color:var(--ube-deep)!important}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+  .burger span{width:26px;height:2px;background:#fff}
+
+  /* ---- Hero ---- */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;color:#fff}
+  .hero-bg{position:absolute;inset:0;background:url('https://images.pexels.com/photos/35482850/pexels-photo-35482850.jpeg?auto=compress&cs=tinysrgb&w=1800') center/cover no-repeat;animation:heroZoom 26s ease-out infinite alternate}
+  @keyframes heroZoom{from{transform:scale(1.05)}to{transform:scale(1.17)}}
+  .hero-veil{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(52,32,92,.4),rgba(44,26,76,.82) 82%),linear-gradient(to bottom,rgba(52,32,92,.72),rgba(52,32,92,.32) 38%,rgba(44,26,76,.88))}
+  .hero-inner{position:relative;z-index:3;padding:0 22px;max-width:940px}
+  .hero .eyebrow{font-size:12px;letter-spacing:5px;text-transform:uppercase;color:var(--mango-bright);margin-bottom:18px;font-weight:700}
+  .hero .script-aside{font-family:'Gochi Hand',cursive;font-size:clamp(26px,5vw,42px);color:var(--mango-bright);transform:rotate(-4deg);display:inline-block;margin-bottom:2px}
+  .hero h1{font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(60px,13vw,150px);line-height:.9;letter-spacing:-2px;color:#fff;text-shadow:0 5px 30px rgba(0,0,0,.45)}
+  .hero h1 .ube{color:var(--mango-bright)}
+  .hero .tag{font-size:clamp(17px,2.4vw,23px);color:#f3e9d6;margin-top:16px;font-weight:400}
+  .hero .ratings{margin-top:24px;display:flex;gap:8px 24px;justify-content:center;flex-wrap:wrap;font-size:14px;color:#efe6d4}
+  .hero .ratings b{color:var(--mango-bright)}
+  .hero-cta{margin-top:36px;display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:15px 30px;border-radius:44px;font-weight:700;font-size:15px;letter-spacing:.3px;transition:transform .18s,box-shadow .18s,background .2s;cursor:pointer}
+  .btn-mango{background:var(--mango);color:var(--ube-deep);box-shadow:0 10px 24px rgba(239,159,26,.35)}
+  .btn-mango:hover{transform:translateY(-3px);background:var(--mango-bright)}
+  .btn-ghost{border:1.5px solid #fff;color:#fff}
+  .btn-ghost:hover{background:#fff;color:var(--ube-deep);transform:translateY(-3px)}
+  .scroll-chev{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;color:var(--mango-bright);font-size:26px;animation:bob 1.8s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(9px)}}
+
+  /* ---- shells ---- */
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,5vw,40px)}
+  .sec{padding:clamp(64px,9vw,116px) 0}
+  .sec-eyebrow{font-family:'Gochi Hand',cursive;font-size:30px;color:var(--red);transform:rotate(-2deg);display:inline-block;margin-bottom:2px}
+  .sec-title{font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(33px,5vw,55px);line-height:1.04;color:var(--ube-deep);letter-spacing:-1px}
+  .sec-title .accent{color:var(--mango)}
+  .rule{width:62px;height:4px;background:var(--mango);margin:18px 0 0;border-radius:3px}
+
+  /* ---- Story + turo-turo steps ---- */
+  .story{background:var(--ube-deep);color:#f3e9d6}
+  .story .sec-eyebrow{color:var(--mango-bright)}
+  .story .sec-title{color:#fff}
+  .story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,66px);align-items:center}
+  .story-copy p{margin-top:18px;font-size:16.5px;color:#e3d6f2;line-height:1.8}
+  .story-copy .lead{font-size:20px;color:#fff;font-weight:500}
+  .story-photo{position:relative}
+  .story-photo img{width:100%;height:500px;object-fit:cover;border-radius:8px;box-shadow:0 26px 60px rgba(0,0,0,.5);border:5px solid var(--mango)}
+  .story-badge{position:absolute;bottom:-22px;left:-16px;background:var(--mango);color:var(--ube-deep);font-family:'Gochi Hand',cursive;font-size:21px;padding:12px 22px;border-radius:40px;transform:rotate(-5deg);box-shadow:0 12px 28px rgba(0,0,0,.4);line-height:1.1}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+  .step{background:var(--ube-2);border-radius:12px;padding:26px 22px;text-align:center;border:1px solid rgba(249,189,62,.2)}
+  .step .n{width:52px;height:52px;border-radius:50%;background:var(--mango);color:var(--ube-deep);font-family:'Bricolage Grotesque';font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .step h4{font-family:'Bricolage Grotesque';font-weight:700;color:#fff;font-size:19px;margin-bottom:6px}
+  .step p{font-size:14.5px;color:#d8c8ef}
+
+  /* ---- Menu ---- */
+  .menu{background:var(--cream)}
+  .menu-head{text-align:center;margin-bottom:50px}
+  .menu-head .rule{margin:18px auto 0}
+  .menu-note{font-style:italic;color:#8a6f4e;margin-top:14px;font-size:16px}
+  .menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,72px)}
+  .menu-block{margin-bottom:38px}
+  .menu-block h3{font-family:'Bricolage Grotesque';font-weight:800;font-size:16px;letter-spacing:.5px;text-transform:uppercase;color:#fff;background:var(--leaf-deep);display:inline-block;padding:7px 18px;border-radius:6px;margin-bottom:14px;box-shadow:3px 3px 0 var(--mango)}
+  .menu-block.ube h3{background:var(--ube);box-shadow:3px 3px 0 var(--mango-bright)}
+  .menu-block.red h3{background:var(--red);box-shadow:3px 3px 0 var(--mango)}
+  .item-row{padding:13px 0;border-bottom:1.5px dotted #d8c49c}
+  .item-row:last-child{border-bottom:none}
+  .item-row .nm{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:17.5px;color:var(--ube-deep)}
+  .item-row .nm::after{content:"";flex:1;height:0;border-bottom:1.5px dotted #d8c49c;transform:translateY(-5px)}
+  .item-row .desc{display:block;font-style:italic;font-size:14.5px;color:#7c6244;margin-top:4px;line-height:1.55}
+  .callout{background:#fff;border:2px dashed var(--mango);border-radius:12px;padding:22px 24px}
+  .callout h3{font-family:'Bricolage Grotesque';font-weight:800;color:var(--ube-deep);font-size:20px;margin-bottom:6px}
+  .callout p{font-style:italic;color:#7c6244;font-size:15.5px;line-height:1.6}
+
+  /* ---- Gallery ---- */
+  .gallery{background:var(--ube-deep)}
+  .gallery .sec-title{color:#fff}.gallery .sec-eyebrow{color:var(--mango-bright)}
+  .grid-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .grid-photos figure{position:relative;overflow:hidden;border-radius:8px;height:260px}
+  .grid-photos img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+  .grid-photos figure:hover img{transform:scale(1.08)}
+  .grid-photos figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;color:#fff;font-weight:600;font-size:15px;background:linear-gradient(to top,rgba(52,32,92,.92),transparent)}
+
+  /* ---- Reviews ---- */
+  .reviews{background:var(--cream-2)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+  .rev-card{background:#fff;border-radius:14px;padding:28px 24px;box-shadow:0 12px 30px rgba(52,32,92,.1);border-bottom:5px solid var(--mango)}
+  .rev-card .qm{font-family:'Bricolage Grotesque';font-weight:800;font-size:48px;color:var(--mango);line-height:.5}
+  .rev-card p{font-size:16px;font-style:italic;color:var(--ink);margin:8px 0 16px;line-height:1.6}
+  .rev-card .who{font-weight:700;color:var(--ube);font-size:14px}
+  .rev-card .stars{color:var(--mango);font-size:14px;letter-spacing:2px}
+  .rev-lead{text-align:center;max-width:680px;margin:12px auto 0;font-style:italic;font-size:18px;color:#7c6244}
+
+  /* ---- Visit ---- */
+  .visit{background:var(--leaf-deep);color:#eaf6ee}
+  .visit .sec-title{color:#fff}.visit .sec-eyebrow{color:var(--mango-bright)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,62px);margin-top:16px}
+  .visit-info .row{display:flex;gap:14px;padding:17px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+  .visit-info .ic{color:var(--mango-bright);font-size:20px;width:26px;flex-shrink:0;text-align:center}
+  .visit-info b{display:block;font-size:15px;color:#fff;margin-bottom:2px}
+  .visit-info span{font-size:15px;color:#d4e8da}
+  .hours-line{display:flex;justify-content:space-between;font-size:14.5px;color:#d4e8da;padding:3px 0}
+  .hours-line b{color:var(--mango-bright)}
+  .visit-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:24px}
+  .map-wrap{border-radius:10px;overflow:hidden;border:4px solid var(--mango);box-shadow:0 18px 40px rgba(0,0,0,.35);min-height:380px}
+  .map-wrap iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+  /* ---- Closing ---- */
+  .closing{position:relative;text-align:center;color:#fff;background:linear-gradient(rgba(52,32,92,.86),rgba(44,26,76,.92)),url('https://images.pexels.com/photos/35482852/pexels-photo-35482852.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover fixed;padding:clamp(76px,11vw,140px) 0}
+  .closing .script-aside{font-family:'Gochi Hand',cursive;font-size:34px;color:var(--mango-bright);transform:rotate(-3deg);display:inline-block}
+  .closing h2{font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(38px,7vw,72px);margin:6px 0 10px;letter-spacing:-1px}
+  .closing p{font-style:italic;font-size:19px;color:#f0e6d6;max-width:560px;margin:0 auto 28px}
+
+  /* ---- Footer ---- */
+  footer{background:#241245;color:#c9b9e8;padding:54px 0 28px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;align-items:start}
+  footer .mark{font-family:'Bricolage Grotesque';font-weight:800;font-size:26px;color:var(--mango-bright)}
+  footer .mark span{color:#fff}
+  footer .fcol h4{font-family:'Bricolage Grotesque';color:#fff;font-size:16px;margin-bottom:12px;font-weight:700}
+  footer .fcol a,footer .fcol p{display:block;font-size:14px;color:#c9b9e8;margin-bottom:7px;transition:color .2s}
+  footer .fcol a:hover{color:var(--mango-bright)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;text-align:center;font-size:12.5px;color:#9d8bc4}
+
+  /* ---- Reveal ---- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+  .reveal.visible{opacity:1;transform:none}
+  .reveal.instant{transition:none}
+
+  @media(max-width:860px){
+    .navlinks{position:fixed;inset:0 0 0 auto;width:min(78vw,320px);background:rgba(52,32,92,.99);flex-direction:column;justify-content:center;gap:30px;transform:translateX(100%);transition:transform .35s;box-shadow:-10px 0 40px rgba(0,0,0,.5)}
+    .navlinks.open{transform:none}.navlinks a{font-size:20px}
+    .burger{display:flex;z-index:120}
+    .story-grid,.visit-grid,.menu-cols,.foot-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .grid-photos{grid-template-columns:1fr 1fr}.rev-grid{grid-template-columns:1fr}
+    .story-photo img{height:380px}.map-wrap{min-height:320px}
+  }
+  @media(max-width:520px){.grid-photos{grid-template-columns:1fr}.hero .ratings{flex-direction:column;gap:5px}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <div class="mark">Turo <span>Turo</span></div>
+    <div class="sub">Filipino Cuisine · Jacksonville, NC</div>
+  </a>
+  <nav class="navlinks" id="navlinks">
+    <a href="#story" onclick="closeNav()">Our Story</a>
+    <a href="#menu" onclick="closeNav()">Menu</a>
+    <a href="#gallery" onclick="closeNav()">Gallery</a>
+    <a href="#reviews" onclick="closeNav()">Reviews</a>
+    <a href="#visit" onclick="closeNav()">Visit</a>
+    <a class="nav-call" href="tel:+19103339294" onclick="closeNav()">(910) 333-9294</a>
+  </nav>
+  <div class="burger" id="burger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div><div class="hero-veil"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">Filipino Turo-Turo · Jacksonville, North Carolina</div>
+    <div class="script-aside">point, point, plate!</div>
+    <h1>Turo <span class="ube">Turo</span></h1>
+    <p class="tag">A family kitchen serving the Filipino food that tastes just like home.</p>
+    <div class="ratings">
+      <span>★ <b>Loved on Yelp</b> · 175+ reviews</span>
+      <span><b>Featured</b> · Our State Int'l Food Trail</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-mango" href="#menu">See the Menu</a>
+      <a class="btn btn-ghost" href="tel:+19103339294">Call to Order</a>
+    </div>
+  </div>
+  <a href="#story" class="scroll-chev" aria-label="Scroll down">⌄</a>
+</section>
+
+<div class="banig" aria-hidden="true"></div>
+
+<!-- STORY -->
+<section class="sec story" id="story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-copy reveal">
+        <span class="sec-eyebrow">Kumain na! — Let's eat</span>
+        <h2 class="sec-title">No menu to puzzle over.<br>Just point, and eat well.</h2>
+        <div class="rule"></div>
+        <p class="lead">“Turo turo” means “point point” — the most welcoming way to eat Filipino food. You walk up to a steaming hot bar, see everything laid out, and simply point to what looks good.</p>
+        <p>It's a family-run kitchen tucked just off Western Boulevard, where the adobo simmers in vinegar and soy, the kare-kare is rich with peanut, and the lumpia comes out hot and shatter-crisp. Everything is made fresh, plated generously, and priced so a little goes a long way — about $30 will happily feed three or four.</p>
+        <p>Whether you grew up on this food or you're trying it for the very first time, the photos above the counter make it easy — and the welcome makes it feel like a Filipino family just pulled out a chair for you.</p>
+      </div>
+      <div class="story-photo reveal">
+        <img src="https://images.pexels.com/photos/37166989/pexels-photo-37166989.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Warm, inviting casual eatery interior" loading="lazy" />
+        <div class="story-badge">Made fresh<br>every day</div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal"><div class="n">1</div><h4>Come up to the bar</h4><p>See the day's dishes steaming and ready, with photos to guide you.</p></div>
+      <div class="step reveal"><div class="n">2</div><h4>Point to what you want</h4><p>Mix and match — a little of this, a lot of that, all over rice.</p></div>
+      <div class="step reveal"><div class="n">3</div><h4>Sit down &amp; feast</h4><p>Hearty, homestyle, and generous. Dine in or take it to go.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="banig" aria-hidden="true"></div>
+
+<!-- MENU -->
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="menu-head reveal">
+      <span class="sec-eyebrow">Sarap! — So good</span>
+      <h2 class="sec-title">What's on the <span class="accent">Bar</span></h2>
+      <div class="rule"></div>
+      <p class="menu-note">Turo-turo dishes change with the day — here are the favorites our regulars come back for. Call ahead to hear what's hot and ready.</p>
+    </div>
+
+    <div class="menu-cols">
+      <div>
+        <div class="menu-block reveal">
+          <h3>Ulam · Mains over Rice</h3>
+          <div class="item-row"><span class="nm">Pork &amp; Chicken Adobo</span><span class="desc">The national favorite — braised low in vinegar, soy, and garlic until deeply savory.</span></div>
+          <div class="item-row"><span class="nm">Kare-Kare</span><span class="desc">Rich peanut stew, traditionally with oxtail and vegetables.</span></div>
+          <div class="item-row"><span class="nm">Beef Caldereta</span><span class="desc">Hearty tomato stew with carrots, potatoes, and peas.</span></div>
+          <div class="item-row"><span class="nm">Chicken Curry</span><span class="desc">Filipino-style, warm and comforting.</span></div>
+        </div>
+
+        <div class="menu-block red reveal">
+          <h3>Inihaw &amp; Prito · Grilled &amp; Fried</h3>
+          <div class="item-row"><span class="nm">Lechon Kawali</span><span class="desc">Pork belly deep-fried to a crackling, golden crisp.</span></div>
+          <div class="item-row"><span class="nm">Sisig</span><span class="desc">Sizzling, savory, and citrusy — served hot off the plate over rice.</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="menu-block ube reveal">
+          <h3>Pang-Simula · To Start &amp; Share</h3>
+          <div class="item-row"><span class="nm">Lumpia</span><span class="desc">“Easily the best I've ever had” — crisp Filipino spring rolls, beef or chicken.</span></div>
+          <div class="item-row"><span class="nm">Pancit</span><span class="desc">Perfectly seasoned stir-fried noodles with vegetables.</span></div>
+          <div class="item-row"><span class="nm">Filipino Fried Rice</span><span class="desc">Garlicky and golden — the perfect base for everything.</span></div>
+        </div>
+
+        <div class="menu-block reveal">
+          <h3>Almusal &amp; More · Breakfast + Pho</h3>
+          <div class="item-row"><span class="nm">Longsilog</span><span class="desc">Sweet Filipino sausage with garlic rice and eggs.</span></div>
+          <div class="item-row"><span class="nm">Pho</span><span class="desc">A fragrant Vietnamese beef noodle soup, made to order.</span></div>
+        </div>
+
+        <div class="callout reveal">
+          <h3>Ask what's fresh today 🍚</h3>
+          <p>The bar rotates daily, so there's always something new bubbling away. Give us a call and we'll tell you what just came out of the kitchen.</p>
+          <a class="btn btn-mango" style="margin-top:14px" href="tel:+19103339294">Call (910) 333-9294</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec gallery" id="gallery">
+  <div class="wrap">
+    <div class="menu-head reveal">
+      <span class="sec-eyebrow">From the bar</span>
+      <h2 class="sec-title">A Filipino Feast</h2>
+      <div class="rule" style="margin:18px auto 0"></div>
+    </div>
+    <div class="grid-photos">
+      <figure class="reveal"><img src="https://images.pexels.com/photos/6525933/pexels-photo-6525933.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Filipino pork adobo with boiled eggs and rice" loading="lazy"><figcaption>Pork Adobo</figcaption></figure>
+      <figure class="reveal"><img src="https://images.pexels.com/photos/30355484/pexels-photo-30355484.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sizzling sisig on a hotplate with rice" loading="lazy"><figcaption>Sizzling Sisig</figcaption></figure>
+      <figure class="reveal"><img src="https://images.pexels.com/photos/33712072/pexels-photo-33712072.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Crispy Filipino lumpia with dipping sauce" loading="lazy"><figcaption>Crispy Lumpia</figcaption></figure>
+      <figure class="reveal"><img src="https://images.pexels.com/photos/38028297/pexels-photo-38028297.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pancit guisado stir-fried noodles" loading="lazy"><figcaption>Pancit Guisado</figcaption></figure>
+      <figure class="reveal"><img src="https://images.pexels.com/photos/34474143/pexels-photo-34474143.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tender braised pork belly in rich sauce" loading="lazy"><figcaption>Pork Belly</figcaption></figure>
+      <figure class="reveal"><img src="https://images.pexels.com/photos/20089299/pexels-photo-20089299.jpeg?auto=compress&cs=tinysrgb&w=800" alt="A spread of traditional Filipino dishes" loading="lazy"><figcaption>The Spread</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <div class="menu-head reveal" style="text-align:center">
+      <span class="sec-eyebrow">Salamat! — Thank you</span>
+      <h2 class="sec-title">What Guests Say</h2>
+      <div class="rule" style="margin:18px auto 0"></div>
+      <p class="rev-lead">Real words from diners — and a feature on Our State's International Food Trail.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card reveal"><div class="qm">“</div><p>The lumpia was easily the best I've ever had, and the pancit was perfectly seasoned and delicious.</p><div class="stars">★★★★★</div><div class="who">— Yelp reviewer</div></div>
+      <div class="rev-card reveal"><div class="qm">“</div><p>The pork adobo tastes almost exactly like the homemade version I grew up with. Amazing.</p><div class="stars">★★★★★</div><div class="who">— Yelp reviewer</div></div>
+      <div class="rev-card reveal"><div class="qm">“</div><p>Hands down the BEST Filipino turo-turo restaurant around. Generous portions, friendly service.</p><div class="stars">★★★★★</div><div class="who">— Yelp reviewer</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec visit" id="visit">
+  <div class="wrap">
+    <div class="menu-head reveal" style="text-align:left">
+      <span class="sec-eyebrow">Come hungry</span>
+      <h2 class="sec-title">Find Us</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-info reveal">
+        <div class="row"><div class="ic">📍</div><div><b>Address</b><span>331 Western Blvd, Ste C, Jacksonville, NC 28546<br><span style="font-size:13px;opacity:.8">Near Onslow Memorial Hospital</span></span></div></div>
+        <div class="row"><div class="ic">📞</div><div><b>Phone</b><span><a href="tel:+19103339294" style="color:var(--mango-bright)">(910) 333-9294</a></span></div></div>
+        <div class="row"><div class="ic">🕚</div><div style="flex:1"><b>Hours</b>
+          <div class="hours-line"><span>Monday – Saturday</span><b>11:00 AM – 9:00 PM</b></div>
+          <div class="hours-line"><span>Sunday</span><b>12:00 – 9:00 PM</b></div>
+        </div></div>
+        <div class="visit-actions">
+          <a class="btn btn-mango" href="https://www.google.com/maps/dir/?api=1&destination=331+Western+Blvd+Jacksonville+NC+28546" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/p/Filipino-Cuisine-100046661384630/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe title="Map to Turo Turo Filipino Cuisine, Jacksonville NC" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=331+Western+Blvd+Jacksonville+NC+28546&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <span class="script-aside">Tara, kain na!</span>
+  <h2>Come point. Come eat.</h2>
+  <p>Bring the family, bring an appetite, and let us show you why Filipino food tastes best when it's made like home.</p>
+  <div class="hero-cta">
+    <a class="btn btn-mango" href="tel:+19103339294">Call (910) 333-9294</a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=331+Western+Blvd+Jacksonville+NC+28546" target="_blank" rel="noopener">Directions</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-grid">
+    <div class="fcol">
+      <div class="mark">Turo <span>Turo</span></div>
+      <p style="margin-top:10px;max-width:320px">A family-run Filipino turo-turo kitchen in Jacksonville, NC. Point, point, plate — fresh, homestyle, and generous.</p>
+    </div>
+    <div class="fcol">
+      <h4>Visit</h4>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=331+Western+Blvd+Jacksonville+NC+28546" target="_blank" rel="noopener">331 Western Blvd, Ste C<br>Jacksonville, NC 28546</a>
+      <a href="tel:+19103339294">(910) 333-9294</a>
+    </div>
+    <div class="fcol">
+      <h4>Hours</h4>
+      <p>Mon – Sat · 11 AM – 9 PM</p>
+      <p>Sunday · 12 – 9 PM</p>
+      <a href="https://www.facebook.com/p/Filipino-Cuisine-100046661384630/" target="_blank" rel="noopener">Facebook →</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">© <span id="yr"></span> Turo Turo Filipino Cuisine · Jacksonville, North Carolina</div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav'),navlinks=document.getElementById('navlinks');
+  function toggleNav(){navlinks.classList.toggle('open');}
+  function closeNav(){navlinks.classList.remove('open');}
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>40));
+  if(window.scrollY>40)nav.classList.add('scrolled');
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0){el.classList.add('visible','instant');}else io.observe(el);});
+</script>
+</body>
+</html>
